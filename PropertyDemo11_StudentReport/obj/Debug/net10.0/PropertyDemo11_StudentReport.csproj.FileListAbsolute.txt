@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\bin\Debug\net10.0\PropertyDemo11_StudentReport.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\bin\Debug\net10.0\PropertyDemo11_StudentReport.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\bin\Debug\net10.0\PropertyDemo11_StudentReport.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\bin\Debug\net10.0\PropertyDemo11_StudentReport.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\bin\Debug\net10.0\PropertyDemo11_StudentReport.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\PropertyDemo11_StudentReport.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\PropertyDemo11_StudentReport.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\PropertyDemo11_StudentReport.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\PropertyDemo11_StudentReport.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\PropertyDemo11_StudentReport.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\refint\PropertyDemo11_StudentReport.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\PropertyDemo11_StudentReport.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\PropertyDemo11_StudentReport.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo11_StudentReport\obj\Debug\net10.0\ref\PropertyDemo11_StudentReport.dll

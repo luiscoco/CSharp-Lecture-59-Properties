@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\bin\Debug\net10.0\PropertyDemo10_FieldsVsProperties.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\bin\Debug\net10.0\PropertyDemo10_FieldsVsProperties.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\bin\Debug\net10.0\PropertyDemo10_FieldsVsProperties.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\bin\Debug\net10.0\PropertyDemo10_FieldsVsProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\bin\Debug\net10.0\PropertyDemo10_FieldsVsProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\PropertyDemo10_FieldsVsProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\PropertyDemo10_FieldsVsProperties.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\PropertyDemo10_FieldsVsProperties.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\PropertyDemo10_FieldsVsProperties.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\PropertyDemo10_FieldsVsProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\refint\PropertyDemo10_FieldsVsProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\PropertyDemo10_FieldsVsProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\PropertyDemo10_FieldsVsProperties.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo10_FieldsVsProperties\obj\Debug\net10.0\ref\PropertyDemo10_FieldsVsProperties.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\bin\Debug\net10.0\PropertyDemo03_BackingField.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\bin\Debug\net10.0\PropertyDemo03_BackingField.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\bin\Debug\net10.0\PropertyDemo03_BackingField.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\bin\Debug\net10.0\PropertyDemo03_BackingField.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\bin\Debug\net10.0\PropertyDemo03_BackingField.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\PropertyDemo03_BackingField.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\PropertyDemo03_BackingField.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\PropertyDemo03_BackingField.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\PropertyDemo03_BackingField.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\PropertyDemo03_BackingField.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\refint\PropertyDemo03_BackingField.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\PropertyDemo03_BackingField.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\PropertyDemo03_BackingField.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo03_BackingField\obj\Debug\net10.0\ref\PropertyDemo03_BackingField.dll

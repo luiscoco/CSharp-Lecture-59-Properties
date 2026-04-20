@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\bin\Debug\net10.0\PropertyDemo07_InitProperties.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\bin\Debug\net10.0\PropertyDemo07_InitProperties.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\bin\Debug\net10.0\PropertyDemo07_InitProperties.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\bin\Debug\net10.0\PropertyDemo07_InitProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\bin\Debug\net10.0\PropertyDemo07_InitProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\PropertyDemo07_InitProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\PropertyDemo07_InitProperties.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\PropertyDemo07_InitProperties.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\PropertyDemo07_InitProperties.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\PropertyDemo07_InitProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\refint\PropertyDemo07_InitProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\PropertyDemo07_InitProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\PropertyDemo07_InitProperties.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo07_InitProperties\obj\Debug\net10.0\ref\PropertyDemo07_InitProperties.dll

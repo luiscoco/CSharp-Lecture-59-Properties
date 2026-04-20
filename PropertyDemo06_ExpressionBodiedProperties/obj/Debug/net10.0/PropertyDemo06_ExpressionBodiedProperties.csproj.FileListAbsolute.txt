@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\bin\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\bin\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\bin\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\bin\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\bin\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\refint\PropertyDemo06_ExpressionBodiedProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\PropertyDemo06_ExpressionBodiedProperties.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo06_ExpressionBodiedProperties\obj\Debug\net10.0\ref\PropertyDemo06_ExpressionBodiedProperties.dll

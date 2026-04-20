@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\bin\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\bin\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\bin\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\bin\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\bin\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\refint\PropertyDemo02_ReadOnlyPrivateSet.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\PropertyDemo02_ReadOnlyPrivateSet.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo02_ReadOnlyPrivateSet\obj\Debug\net10.0\ref\PropertyDemo02_ReadOnlyPrivateSet.dll

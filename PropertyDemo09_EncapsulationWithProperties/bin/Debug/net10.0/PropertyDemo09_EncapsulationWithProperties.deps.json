@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "PropertyDemo09_EncapsulationWithProperties/1.0.0": {
+        "runtime": {
+          "PropertyDemo09_EncapsulationWithProperties.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PropertyDemo09_EncapsulationWithProperties/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

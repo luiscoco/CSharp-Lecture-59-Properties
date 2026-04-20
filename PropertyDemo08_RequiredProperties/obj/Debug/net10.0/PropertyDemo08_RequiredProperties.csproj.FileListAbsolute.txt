@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\bin\Debug\net10.0\PropertyDemo08_RequiredProperties.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\bin\Debug\net10.0\PropertyDemo08_RequiredProperties.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\bin\Debug\net10.0\PropertyDemo08_RequiredProperties.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\bin\Debug\net10.0\PropertyDemo08_RequiredProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\bin\Debug\net10.0\PropertyDemo08_RequiredProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\PropertyDemo08_RequiredProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\PropertyDemo08_RequiredProperties.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\PropertyDemo08_RequiredProperties.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\PropertyDemo08_RequiredProperties.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\PropertyDemo08_RequiredProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\refint\PropertyDemo08_RequiredProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\PropertyDemo08_RequiredProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\PropertyDemo08_RequiredProperties.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo08_RequiredProperties\obj\Debug\net10.0\ref\PropertyDemo08_RequiredProperties.dll

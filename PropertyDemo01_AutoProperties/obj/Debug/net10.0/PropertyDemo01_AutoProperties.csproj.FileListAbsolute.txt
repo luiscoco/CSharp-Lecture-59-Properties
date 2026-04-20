@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\bin\Debug\net10.0\PropertyDemo01_AutoProperties.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\bin\Debug\net10.0\PropertyDemo01_AutoProperties.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\bin\Debug\net10.0\PropertyDemo01_AutoProperties.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\bin\Debug\net10.0\PropertyDemo01_AutoProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\bin\Debug\net10.0\PropertyDemo01_AutoProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\PropertyDemo01_AutoProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\PropertyDemo01_AutoProperties.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\PropertyDemo01_AutoProperties.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\PropertyDemo01_AutoProperties.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\PropertyDemo01_AutoProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\refint\PropertyDemo01_AutoProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\PropertyDemo01_AutoProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\PropertyDemo01_AutoProperties.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo01_AutoProperties\obj\Debug\net10.0\ref\PropertyDemo01_AutoProperties.dll

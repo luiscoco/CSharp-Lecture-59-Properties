@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\bin\Debug\net10.0\PropertyDemo12_ChallengeProperties.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\bin\Debug\net10.0\PropertyDemo12_ChallengeProperties.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\bin\Debug\net10.0\PropertyDemo12_ChallengeProperties.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\bin\Debug\net10.0\PropertyDemo12_ChallengeProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\bin\Debug\net10.0\PropertyDemo12_ChallengeProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\PropertyDemo12_ChallengeProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\PropertyDemo12_ChallengeProperties.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\PropertyDemo12_ChallengeProperties.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\PropertyDemo12_ChallengeProperties.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\PropertyDemo12_ChallengeProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\refint\PropertyDemo12_ChallengeProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\PropertyDemo12_ChallengeProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\PropertyDemo12_ChallengeProperties.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo12_ChallengeProperties\obj\Debug\net10.0\ref\PropertyDemo12_ChallengeProperties.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "PropertyDemo04_PropertyValidation/1.0.0": {
+        "runtime": {
+          "PropertyDemo04_PropertyValidation.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PropertyDemo04_PropertyValidation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

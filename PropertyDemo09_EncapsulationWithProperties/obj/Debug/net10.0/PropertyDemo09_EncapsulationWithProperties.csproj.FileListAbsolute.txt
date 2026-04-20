@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\bin\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\bin\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\bin\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\bin\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\bin\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\refint\PropertyDemo09_EncapsulationWithProperties.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\PropertyDemo09_EncapsulationWithProperties.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo09_EncapsulationWithProperties\obj\Debug\net10.0\ref\PropertyDemo09_EncapsulationWithProperties.dll

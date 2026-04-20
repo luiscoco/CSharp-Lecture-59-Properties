@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\bin\Debug\net10.0\PropertyDemo04_PropertyValidation.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\bin\Debug\net10.0\PropertyDemo04_PropertyValidation.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\bin\Debug\net10.0\PropertyDemo04_PropertyValidation.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\bin\Debug\net10.0\PropertyDemo04_PropertyValidation.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\bin\Debug\net10.0\PropertyDemo04_PropertyValidation.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\PropertyDemo04_PropertyValidation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\PropertyDemo04_PropertyValidation.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\PropertyDemo04_PropertyValidation.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\PropertyDemo04_PropertyValidation.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\PropertyDemo04_PropertyValidation.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\refint\PropertyDemo04_PropertyValidation.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\PropertyDemo04_PropertyValidation.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\PropertyDemo04_PropertyValidation.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo04_PropertyValidation\obj\Debug\net10.0\ref\PropertyDemo04_PropertyValidation.dll

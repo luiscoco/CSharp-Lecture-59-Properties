@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\bin\Debug\net10.0\PropertyDemo05_ComputedProperty.exe
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\bin\Debug\net10.0\PropertyDemo05_ComputedProperty.deps.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\bin\Debug\net10.0\PropertyDemo05_ComputedProperty.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\bin\Debug\net10.0\PropertyDemo05_ComputedProperty.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\bin\Debug\net10.0\PropertyDemo05_ComputedProperty.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\PropertyDemo05_ComputedProperty.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\PropertyDemo05_ComputedProperty.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\PropertyDemo05_ComputedProperty.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\PropertyDemo05_ComputedProperty.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\PropertyDemo05_ComputedProperty.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\refint\PropertyDemo05_ComputedProperty.dll
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\PropertyDemo05_ComputedProperty.pdb
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\PropertyDemo05_ComputedProperty.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 59 Properties\PropertyDemo05_ComputedProperty\obj\Debug\net10.0\ref\PropertyDemo05_ComputedProperty.dll
